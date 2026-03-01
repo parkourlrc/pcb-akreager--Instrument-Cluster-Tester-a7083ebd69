@@ -1,0 +1,108 @@
+# ============================================================
+# Cluster Tester .gitignore
+# RP2350 firmware + KiCad 9 PCB design + LibreOffice docs
+# ============================================================
+
+# --- RP2350 / Raspberry Pi Pico Firmware ---
+# MicroPython compiled bytecode
+__pycache__/
+*.pyc
+*.pyo
+
+# Arduino IDE / Earle Philhower RP2040 core build output
+build/
+
+# PlatformIO (if used)
+.pio/
+
+# CMake build directories (Pico C SDK)
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+*.cmake
+Makefile
+
+# Compiled binaries — regenerate from source
+*.uf2
+*.elf
+*.bin
+*.hex
+*.map
+
+# Pico SDK local overrides
+pico_sdk_import.cmake
+
+# --- VS Code ---
+.vscode/
+
+# --- KiCad 9 ---
+# Backups
+*-backups/
+*.bak
+*.bck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*~
+
+# Autosave files
+\#auto_saved_files\#
+_autosave-*
+
+# Local project settings (per-user window positions, etc.)
+*.kicad_prl
+
+# Netlists (generated from schematic)
+*.net
+
+# Autorouter files (exported from PCBnew)
+*.dsn
+*.ses
+
+# Fabrication outputs — regenerate from source
+# Uncomment to track gerbers in git:
+# !production/
+# gerbers/
+# *.gbr
+# *.drl
+# *.gbrjob
+
+# DRC/ERC reports (generated, not source)
+*.erc
+*.drc
+
+# Legacy KiCad file formats
+*-cache.lib
+*-rescue.lib
+*.sch-bak
+*.lib-bak
+fp-info-cache
+
+# Lock files
+*.lck
+
+# --- 3D Models (track .step, ignore large mesh files) ---
+*.wrl
+
+# --- LibreOffice ---
+# Lock files created when a document is open
+.~lock.*#
+
+# Temporary/recovery files
+*.tmp
+
+# LibreOffice backup copies (auto-generated)
+# Note: distinct from KiCad .bak — both covered above
+# No additional entries needed
+
+# --- Spreadsheets / Docs (track ODS/ODT source, ignore xlsx exports) ---
+# Uncomment if you prefer to only track open formats:
+# *.xlsx
+# *.docx
+
+# --- OS junk ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Misc ---
+dir_list.csv
